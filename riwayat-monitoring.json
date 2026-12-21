@@ -1,0 +1,202 @@
+{
+  "statusApi": "Status API aman",
+  "isAman": true,
+  "updateTerakhir": "14 menit lalu",
+  "tegangan": 232.7,
+  "meterId": "spm32-rs232-63",
+  "waktuCek": "22.19.45",
+  "riwayat": [
+    {
+      "waktu": "22.19.45",
+      "statusApi": "Status API aman",
+      "isAman": true,
+      "updateTerakhir": "14 menit lalu",
+      "tegangan": 232.7,
+      "meterId": "spm32-rs232-63"
+    },
+    {
+      "waktu": "22.04.45",
+      "statusApi": "Status API aman",
+      "isAman": true,
+      "updateTerakhir": "14 menit lalu",
+      "tegangan": 232.43,
+      "meterId": "spm32-rs232-63"
+    },
+    {
+      "waktu": "21.49.45",
+      "statusApi": "Status API aman",
+      "isAman": true,
+      "updateTerakhir": "14 menit lalu",
+      "tegangan": 231.64,
+      "meterId": "spm32-rs232-63"
+    },
+    {
+      "waktu": "21.34.45",
+      "statusApi": "Status API aman",
+      "isAman": true,
+      "updateTerakhir": "14 menit lalu",
+      "tegangan": 231.6,
+      "meterId": "spm32-rs232-63"
+    },
+    {
+      "waktu": "21.19.45",
+      "statusApi": "Status API aman",
+      "isAman": true,
+      "updateTerakhir": "14 menit lalu",
+      "tegangan": 232.77,
+      "meterId": "spm32-rs232-63"
+    },
+    {
+      "waktu": "21.04.45",
+      "statusApi": "Status API aman",
+      "isAman": true,
+      "updateTerakhir": "14 menit lalu",
+      "tegangan": 232.09,
+      "meterId": "spm32-rs232-63"
+    },
+    {
+      "waktu": "20.49.45",
+      "statusApi": "Status API aman",
+      "isAman": true,
+      "updateTerakhir": "14 menit lalu",
+      "tegangan": 230.72,
+      "meterId": "spm32-rs232-63"
+    },
+    {
+      "waktu": "20.34.45",
+      "statusApi": "Status API aman",
+      "isAman": true,
+      "updateTerakhir": "14 menit lalu",
+      "tegangan": 231.2,
+      "meterId": "spm32-rs232-63"
+    },
+    {
+      "waktu": "20.19.45",
+      "statusApi": "Status API aman",
+      "isAman": true,
+      "updateTerakhir": "14 menit lalu",
+      "tegangan": 231.28,
+      "meterId": "spm32-rs232-63"
+    },
+    {
+      "waktu": "20.04.45",
+      "statusApi": "Status API aman",
+      "isAman": true,
+      "updateTerakhir": "14 menit lalu",
+      "tegangan": 230.53,
+      "meterId": "spm32-rs232-63"
+    },
+    {
+      "waktu": "19.49.45",
+      "statusApi": "Status API aman",
+      "isAman": true,
+      "updateTerakhir": "14 menit lalu",
+      "tegangan": 229.06,
+      "meterId": "spm32-rs232-63"
+    },
+    {
+      "waktu": "19.34.45",
+      "statusApi": "Status API aman",
+      "isAman": true,
+      "updateTerakhir": "14 menit lalu",
+      "tegangan": 228.73,
+      "meterId": "spm32-rs232-63"
+    },
+    {
+      "waktu": "19.19.45",
+      "statusApi": "Status API aman",
+      "isAman": true,
+      "updateTerakhir": "14 menit lalu",
+      "tegangan": 229.51,
+      "meterId": "spm32-rs232-63"
+    },
+    {
+      "waktu": "19.04.45",
+      "statusApi": "Status API aman",
+      "isAman": true,
+      "updateTerakhir": "14 menit lalu",
+      "tegangan": 228.53,
+      "meterId": "spm32-rs232-63"
+    },
+    {
+      "waktu": "18.49.45",
+      "statusApi": "Status API aman",
+      "isAman": true,
+      "updateTerakhir": "14 menit lalu",
+      "tegangan": 228.88,
+      "meterId": "spm32-rs232-63"
+    },
+    {
+      "waktu": "18.34.45",
+      "statusApi": "Status API aman",
+      "isAman": true,
+      "updateTerakhir": "14 menit lalu",
+      "tegangan": 229.73,
+      "meterId": "spm32-rs232-63"
+    },
+    {
+      "waktu": "18.19.45",
+      "statusApi": "Status API aman",
+      "isAman": true,
+      "updateTerakhir": "14 menit lalu",
+      "tegangan": 229.83,
+      "meterId": "spm32-rs232-63"
+    },
+    {
+      "waktu": "18.04.45",
+      "statusApi": "Status API aman",
+      "isAman": true,
+      "updateTerakhir": "14 menit lalu",
+      "tegangan": 228.14,
+      "meterId": "spm32-rs232-63"
+    },
+    {
+      "waktu": "17.49.46",
+      "statusApi": "Gagal memantau endpoint API",
+      "isAman": false,
+      "updateTerakhir": "-",
+      "tegangan": 0,
+      "meterId": "-"
+    },
+    {
+      "waktu": "15.44.21",
+      "statusApi": "Status API aman",
+      "isAman": true,
+      "updateTerakhir": "9 menit lalu",
+      "tegangan": 229.31,
+      "meterId": "spm32-rs232-63"
+    },
+    {
+      "waktu": "15.29.21",
+      "statusApi": "Status API aman",
+      "isAman": true,
+      "updateTerakhir": "9 menit lalu",
+      "tegangan": 229.35,
+      "meterId": "spm32-rs232-63"
+    },
+    {
+      "waktu": "15.14.21",
+      "statusApi": "Status API aman",
+      "isAman": true,
+      "updateTerakhir": "9 menit lalu",
+      "tegangan": 229.29,
+      "meterId": "spm32-rs232-63"
+    },
+    {
+      "waktu": "14.59.21",
+      "statusApi": "Status API aman",
+      "isAman": true,
+      "updateTerakhir": "9 menit lalu",
+      "tegangan": 230.14,
+      "meterId": "spm32-rs232-63"
+    },
+    {
+      "waktu": "14.38.18",
+      "statusApi": "Status API aman",
+      "isAman": true,
+      "updateTerakhir": "3 menit lalu",
+      "tegangan": 229.62,
+      "meterId": "spm32-rs232-63"
+    }
+  ]
+}
